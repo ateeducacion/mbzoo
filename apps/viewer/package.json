@@ -14,12 +14,12 @@
   "dependencies": {
     "@mbzoo/core": "workspace:*",
     "dompurify": "3.5.1",
-    "fflate": "0.8.3",
+    "fflate": "0.8.4",
     "h5p-standalone": "^3.8.2",
     "pdfjs-dist": "^6.5.438",
-    "scorm-again": "3.6.0"
+    "scorm-again": "3.7.0"
   },
   "devDependencies": {
-    "vite": "8.4.1"
+    "vite": "8.4.2"
   }
 }

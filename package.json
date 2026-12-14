@@ -31,10 +31,10 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.10",
-    "@playwright/test": "1.65.2",
+    "@playwright/test": "1.66.0",
     "@types/bun": "1.4.5",
     "@zip.js/zip.js": "2.25.1",
-    "fflate": "0.8.3",
+    "fflate": "0.8.4",
     "typescript": "7.0.2"
   }
 }
