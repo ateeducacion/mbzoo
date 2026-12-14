@@ -13,6 +13,6 @@
   },
   "dependencies": {
     "@mbzoo/core": "workspace:*",
-    "fflate": "0.8.3"
+    "fflate": "0.8.4"
   }
 }
