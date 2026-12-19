@@ -1,4 +1,5 @@
 import { describe, expect, test } from 'bun:test'
+
 import { type LessonJumpKind, parseLessonXml } from '../src/moodle/lesson-xml.ts'
 
 // mod/lesson writes <page> and <answer> unconditionally and gates only

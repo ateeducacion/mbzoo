@@ -1,5 +1,7 @@
 import { describe, expect, test } from 'bun:test'
+
 import { strToU8, zipSync } from 'fflate'
+
 import { LazyZipReader, MbzParseError } from '../src/index.ts'
 
 const SIG_EOCD = 0x06054b50

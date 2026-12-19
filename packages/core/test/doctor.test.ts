@@ -1,5 +1,7 @@
 import { describe, expect, test } from 'bun:test'
+
 import { gzipSync, strToU8, zipSync } from 'fflate'
+
 import { crc32 } from '../src/doctor/bytes.ts'
 import { EVIDENCE_TEXT, fillEvidence } from '../src/doctor/evidence.ts'
 import { analyzeBackup, applyRepairs, reportJson, reportText, TarGzReader } from '../src/index.ts'
@@ -426,9 +428,9 @@ describe('applyRepairs', () => {
     ).toBe(false)
     expect(new Uint8Array(await source.arrayBuffer())).toEqual(original)
 
-    const reader = await (await import('../src/archive/lazy-zip-reader.ts')).LazyZipReader.open(
-      outcome.blob,
-    )
+    const reader = await (
+      await import('../src/archive/lazy-zip-reader.ts')
+    ).LazyZipReader.open(outcome.blob)
     const quiz = new TextDecoder().decode(await reader.readEntry('activities/quiz_20/quiz.xml'))
     const questions = new TextDecoder().decode(await reader.readEntry('questions.xml'))
     const course = new TextDecoder().decode(await reader.readEntry('course/course.xml'))
@@ -474,9 +476,9 @@ describe('applyRepairs', () => {
     const id = before.findings.find((finding) => finding.ruleId === 'files.size')?.id
     if (!id) throw new Error('missing size repair')
     const outcome = await applyRepairs(source, [id], { filename: 'files.mbz' })
-    const reader = await (await import('../src/archive/lazy-zip-reader.ts')).LazyZipReader.open(
-      outcome.blob,
-    )
+    const reader = await (
+      await import('../src/archive/lazy-zip-reader.ts')
+    ).LazyZipReader.open(outcome.blob)
     const files = new TextDecoder().decode(await reader.readEntry('files.xml'))
     const payload = await reader.readEntry(`files/${hash.slice(0, 2)}/${hash}`)
     await reader.close()
@@ -500,9 +502,9 @@ describe('applyRepairs', () => {
       /confirmation/,
     )
     const outcome = await applyRepairs(source, [id], { filename: 'chars.mbz', confirmed: true })
-    const reader = await (await import('../src/archive/lazy-zip-reader.ts')).LazyZipReader.open(
-      outcome.blob,
-    )
+    const reader = await (
+      await import('../src/archive/lazy-zip-reader.ts')
+    ).LazyZipReader.open(outcome.blob)
     const backup = new TextDecoder().decode(await reader.readEntry('moodle_backup.xml'))
     await reader.close()
     expect(backup).toContain('<title>AB</title>')

@@ -17,8 +17,8 @@
 | `bun test packages apps fixtures` | unit tests (bun:test) |
 | `bun run test:e2e` | Playwright specs against the built viewer |
 | `bun run cli -- <file.mbz>` | inspect a backup from the terminal |
-| `bun run lint` / `format` | Biome check/fix |
-| `bun run typecheck` | strict TypeScript across workspaces |
+| `bun run lint` / `format` | `bun lint` / `bun fmt` |
+| `bun run typecheck` | strict TypeScript across workspaces (`bun check`) |
 | `bun run research:indexes` | regenerate research indexes |
 | `bun run research:validate` | validate research records + index freshness |
 | `bun run check` | the full local CI equivalent |

@@ -1,5 +1,7 @@
 import { describe, expect, test } from 'bun:test'
+
 import { strToU8, zipSync } from 'fflate'
+
 import { openBackup } from '../src/index.ts'
 
 const XML = '<?xml version="1.0" encoding="UTF-8"?>\n'

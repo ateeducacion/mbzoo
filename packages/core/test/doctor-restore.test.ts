@@ -1,5 +1,7 @@
 import { describe, expect, test } from 'bun:test'
+
 import { gzipSync, strToU8, zipSync } from 'fflate'
+
 import { rewriteArchive } from '../src/archive/rewrite.ts'
 import { sameBytes, sha1Hex } from '../src/doctor/bytes.ts'
 import { EMPTY_QUESTIONS_XML, EMPTY_ROLES_XML } from '../src/doctor/restore.ts'

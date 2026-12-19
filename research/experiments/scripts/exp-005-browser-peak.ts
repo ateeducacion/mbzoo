@@ -15,6 +15,7 @@
  * Needs `bun run build:viewer` first. Measurement harness, not product code.
  */
 import { spawn } from 'node:child_process'
+
 import { chromium } from '@playwright/test'
 
 const path = process.argv[2]

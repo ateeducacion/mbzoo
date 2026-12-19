@@ -1,6 +1,8 @@
 import { describe, expect, test } from 'bun:test'
 import { join } from 'node:path'
+
 import { type Zippable, zipSync } from 'fflate'
+
 import { openBackup } from '../src/open-backup.ts'
 
 const FIXTURE = join(import.meta.dir, '../../../fixtures/files/demo-course-zip.mbz')
@@ -39,7 +41,7 @@ describe('openBackup degradation paths', () => {
 
   test('zip lacking moodle_backup.xml is rejected clearly', async () => {
     const blob = await rebuildZip((n) => n !== 'moodle_backup.xml')
-    expect(openBackup(blob)).rejects.toThrow(/not found/)
+    await expect(openBackup(blob)).rejects.toThrow(/not found/)
   })
 
   test('entry reads outside the archive throw MbzParseError', async () => {

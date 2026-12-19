@@ -1,5 +1,7 @@
 import { afterEach, describe, expect, test } from 'bun:test'
+
 import { EVIDENCE_TEXT, LIMITATIONS, RULES } from '@mbzoo/core'
+
 import { evidenceText } from '../src/doctor-panel.ts'
 import { detectLang, labelled, STRINGS } from '../src/lib/i18n.ts'
 

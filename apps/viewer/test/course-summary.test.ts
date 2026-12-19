@@ -1,5 +1,7 @@
 import { describe, expect, test } from 'bun:test'
+
 import type { CourseInfo, ParsedBackup } from '@mbzoo/core'
+
 import { buildCourseData, courseDataRows } from '../src/course-summary.ts'
 import { appendRawXml, MAX_RAW_CHARS, rawXmlView } from '../src/lib/raw-xml.ts'
 

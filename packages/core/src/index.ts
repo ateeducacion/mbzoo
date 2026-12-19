@@ -83,10 +83,7 @@ export {
   backupLinkUrl,
   decodeBackupLink,
 } from './moodle/links.ts'
-export {
-  type ActivitySettings,
-  parseModuleXml,
-} from './moodle/module-xml.ts'
+export { type ActivitySettings, parseModuleXml } from './moodle/module-xml.ts'
 export {
   type ImscpItem,
   MAX_PHP_BYTES,

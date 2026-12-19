@@ -8,6 +8,7 @@
  */
 
 import { unzipSync } from 'fflate'
+
 import { H5P_CSP, injectCsp } from './preview-utils.ts'
 
 /** Package files by path. A Map keeps every lookup O(1) (packages reach ~150 entries). */

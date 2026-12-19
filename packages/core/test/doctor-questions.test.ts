@@ -1,4 +1,5 @@
 import { describe, expect, test } from 'bun:test'
+
 import { type NamedXml, planQuestions } from '../src/doctor/questions.ts'
 import type { Finding } from '../src/index.ts'
 

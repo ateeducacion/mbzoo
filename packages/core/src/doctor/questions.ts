@@ -405,15 +405,13 @@ function buildRandomRepair(
       safety: 'confirmation-required',
       apply: (xml) => deleteBankEntry(xml, spec.bankEntryId),
     },
-    ...quizEntries.map(
-      (entry): RepairStep => ({
-        id,
-        order: 30,
-        entry,
-        safety: 'confirmation-required',
-        apply: (xml) => rewriteSlotReferences(xml, spec),
-      }),
-    ),
+    ...quizEntries.map((entry): RepairStep => ({
+      id,
+      order: 30,
+      entry,
+      safety: 'confirmation-required',
+      apply: (xml) => rewriteSlotReferences(xml, spec),
+    })),
   ]
   const originals = new Map<string, string>()
   for (const file of questionFiles) originals.set(file.name, file.xml)

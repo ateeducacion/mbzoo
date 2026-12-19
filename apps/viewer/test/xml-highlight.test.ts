@@ -1,4 +1,5 @@
 import { describe, expect, test } from 'bun:test'
+
 import { tokenizeXml } from '../src/lib/xml-highlight.ts'
 
 /** Concatenated token text must always reproduce the source verbatim. */

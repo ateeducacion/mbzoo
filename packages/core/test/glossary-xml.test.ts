@@ -1,4 +1,5 @@
 import { describe, expect, test } from 'bun:test'
+
 import { parseGlossaryXml } from '../src/moodle/glossary-xml.ts'
 
 const GLOSSARY = `<?xml version="1.0"?>

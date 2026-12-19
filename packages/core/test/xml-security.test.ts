@@ -1,4 +1,5 @@
 import { describe, expect, test } from 'bun:test'
+
 import { parseFilesXml } from '../src/moodle/files-xml.ts'
 import { parseXmlEvents } from '../src/moodle/xml.ts'
 
@@ -45,10 +46,10 @@ describe('parseFilesXml', () => {
 describe('parseXmlEvents security limits', () => {
   test('rejects DOCTYPE (XXE / entity-expansion surface)', async () => {
     const evil = `<!DOCTYPE foo [<!ENTITY xxe SYSTEM "file:///etc/passwd">]><a>&xxe;</a>`
-    expect(parseXmlEvents(evil, () => {})).rejects.toThrow()
+    await expect(parseXmlEvents(evil, () => {})).rejects.toThrow()
   })
 
   test('rejects malformed XML', async () => {
-    expect(parseXmlEvents('<a><b></a></b>', () => {})).rejects.toThrow()
+    await expect(parseXmlEvents('<a><b></a></b>', () => {})).rejects.toThrow()
   })
 })

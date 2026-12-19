@@ -1,4 +1,5 @@
 import { describe, expect, test } from 'bun:test'
+
 import { detectFormat, sanitizeTarName } from '../src/index.ts'
 
 describe('detectFormat', () => {

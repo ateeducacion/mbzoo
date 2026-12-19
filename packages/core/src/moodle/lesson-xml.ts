@@ -133,8 +133,7 @@ export async function parseLessonXml(xml: string): Promise<MoodleLesson> {
   let text = ''
   let page: MutablePage | undefined
   let answer:
-    | { id: number; text: string; response: string; jumpto: number; grade: number }
-    | undefined
+    { id: number; text: string; response: string; jumpto: number; grade: number } | undefined
 
   const leafOf = (): string | undefined => path[path.length - 1]
   const parentOf = (): string | undefined => path[path.length - 2]

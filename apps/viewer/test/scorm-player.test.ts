@@ -1,5 +1,7 @@
 import { describe, expect, test } from 'bun:test'
+
 import type { ScormSco } from '@mbzoo/core'
+
 import {
   runtimeScript,
   scormBootScript,

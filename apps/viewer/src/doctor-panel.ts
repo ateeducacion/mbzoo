@@ -5,13 +5,14 @@
 import {
   type DiagnosticReport,
   type Evidence,
-  type Finding,
   fillEvidence,
+  type Finding,
   type Repairability,
   reportJson,
   type Severity,
 } from '@mbzoo/core'
-import { detectLang, labelled, STRINGS, type StringKey, t } from './lib/i18n.ts'
+
+import { detectLang, labelled, type StringKey, STRINGS, t } from './lib/i18n.ts'
 import { formatBytes } from './lib/preview-utils.ts'
 import type { DoctorAnalyzeResponse, DoctorProgress, DoctorRepairResponse } from './worker.ts'
 

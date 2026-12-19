@@ -1,4 +1,5 @@
 import { describe, expect, test } from 'bun:test'
+
 import { humanizeAvailability } from '../src/moodle/availability.ts'
 import { parseBookXml } from '../src/moodle/book-xml.ts'
 import { parseGlossaryXml } from '../src/moodle/glossary-xml.ts'
