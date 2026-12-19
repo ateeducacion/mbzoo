@@ -77,11 +77,11 @@ describe('openBackup (synthetic ZIP fixture)', () => {
 describe('format detection and error handling', () => {
   test('rejects non-backup files with a clear error', async () => {
     const notMbz = new Blob([new TextEncoder().encode('definitely not an mbz')])
-    expect(openBackup(notMbz)).rejects.toBeInstanceOf(MbzParseError)
+    await expect(openBackup(notMbz)).rejects.toBeInstanceOf(MbzParseError)
   })
 
   test('rejects empty input', async () => {
-    expect(openBackup(new Blob([]))).rejects.toBeInstanceOf(MbzParseError)
+    await expect(openBackup(new Blob([]))).rejects.toBeInstanceOf(MbzParseError)
   })
 })
 

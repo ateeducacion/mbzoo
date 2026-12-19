@@ -48,7 +48,7 @@ describe('TarGzReader', () => {
     const entries = await reader.listEntries()
     expect(entries).toEqual([{ name: 'moodle_backup.xml', uncompressedSize: 9 }])
     expect(new TextDecoder().decode(await reader.readEntry('moodle_backup.xml'))).toBe('hello mbz')
-    expect(reader.readEntry('missing.xml')).rejects.toThrow()
+    await expect(reader.readEntry('missing.xml')).rejects.toThrow()
     await reader.close()
   })
 

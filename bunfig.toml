@@ -6,3 +6,23 @@ coverageThreshold = { line = 0.9, function = 0.85, statement = 0.9 }
 
 [install]
 fallback = false
+
+# Lint (bun lint): Bun's defaults (ESLint and typescript-eslint recommended) plus the rule Biome enforced.
+[lint]
+ignorePatterns = ["**/dist/", "coverage/", "research/indexes/", "**/public/docs/", "test-results/", "playwright-report/"]
+
+[lint.rules]
+"import/enforce-node-protocol-usage" = ["error", "always"]
+
+# Format (bun fmt): the style Biome had. Markdown and YAML stay unformatted, as with Biome.
+[fmt]
+printWidth = 100
+singleQuote = true
+semi = false
+trailingComma = "all"
+sortImports = true
+ignorePatterns = ["**/dist/", "coverage/", "research/indexes/", "**/public/docs/", "**/*.md", "**/*.yml", "**/*.yaml", "LICENSE"]
+
+[[fmt.overrides]]
+files = ["**/*.css", "**/*.html", "**/*.json"]
+options = { singleQuote = false }

@@ -39,7 +39,7 @@ describe('openBackup degradation paths', () => {
 
   test('zip lacking moodle_backup.xml is rejected clearly', async () => {
     const blob = await rebuildZip((n) => n !== 'moodle_backup.xml')
-    expect(openBackup(blob)).rejects.toThrow(/not found/)
+    await expect(openBackup(blob)).rejects.toThrow(/not found/)
   })
 
   test('entry reads outside the archive throw MbzParseError', async () => {
