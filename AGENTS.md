@@ -71,7 +71,7 @@ an existing server. Do not import playground shell selectors or WASM boot waits.
   do not weaken flags.
 - No comments unless they explain a non-obvious "why"; cite decision/source IDs
   where relevant, e.g. `(ADR-0005)`, `(REPO-004)`.
-- Biome owns formatting and linting; do not add ESLint/Prettier.
+- `bun lint` and `bun fmt` (config in `bunfig.toml`) own linting and formatting; `bun check` does the typecheck. Do not add Biome, ESLint, Prettier or `typescript`.
 - Every behavior change ships with tests covering happy path and edges.
 
 ## Security rules (binding)
