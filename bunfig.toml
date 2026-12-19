@@ -9,20 +9,37 @@ fallback = false
 
 # Lint (bun lint): Bun's defaults (ESLint and typescript-eslint recommended) plus the rule Biome enforced.
 [lint]
-ignorePatterns = ["**/dist/", "coverage/", "research/indexes/", "**/public/docs/", "test-results/", "playwright-report/"]
+ignorePatterns = [
+  "**/dist/",
+  "coverage/",
+  "research/indexes/",
+  "**/public/docs/",
+  "test-results/",
+  "playwright-report/",
+]
 
 [lint.rules]
 "import/enforce-node-protocol-usage" = ["error", "always"]
 
-# Format (bun fmt): the style Biome had. Markdown and YAML stay unformatted, as with Biome.
+# Format (bun fmt): the style Biome had. Markdown, YAML and HTML stay unformatted, as with Biome.
 [fmt]
 printWidth = 100
 singleQuote = true
 semi = false
 trailingComma = "all"
 sortImports = true
-ignorePatterns = ["**/dist/", "coverage/", "research/indexes/", "**/public/docs/", "**/*.md", "**/*.yml", "**/*.yaml", "LICENSE"]
+ignorePatterns = [
+  "**/dist/",
+  "coverage/",
+  "research/indexes/",
+  "**/public/docs/",
+  "**/*.md",
+  "**/*.yml",
+  "**/*.yaml",
+  "**/*.html",
+  "LICENSE",
+]
 
 [[fmt.overrides]]
-files = ["**/*.css", "**/*.html", "**/*.json"]
+files = ["**/*.css", "**/*.json"]
 options = { singleQuote = false }
