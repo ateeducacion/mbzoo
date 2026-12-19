@@ -6,6 +6,7 @@
  * implementation detail behind these functions.
  */
 import type { SaxesStartTag } from 'saxes'
+
 import { MbzParseError } from '../model/backup.ts'
 
 export interface XmlTextEvent {

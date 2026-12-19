@@ -13,6 +13,7 @@
 import { createHash } from 'node:crypto'
 import { mkdir, writeFile } from 'node:fs/promises'
 import { join } from 'node:path'
+
 import { strToU8, type Zippable, zipSync } from 'fflate'
 
 const OUT_DIR = join(import.meta.dir, '..', 'files')

@@ -1,5 +1,6 @@
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+
 import { defineConfig } from '@rspress/core'
 
 // Source of truth is the repo's docs/ directory (ARCHITECTURE.md and

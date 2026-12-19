@@ -1,4 +1,5 @@
 import { describe, expect, test } from 'bun:test'
+
 import { backupLinkUrl, decodeBackupLink } from '../src/moodle/links.ts'
 
 const SITE = 'https://learn.saylor.org'

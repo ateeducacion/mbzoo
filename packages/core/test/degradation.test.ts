@@ -1,6 +1,8 @@
 import { describe, expect, test } from 'bun:test'
 import { join } from 'node:path'
+
 import { type Zippable, zipSync } from 'fflate'
+
 import { openBackup } from '../src/open-backup.ts'
 
 const FIXTURE = join(import.meta.dir, '../../../fixtures/files/demo-course-zip.mbz')

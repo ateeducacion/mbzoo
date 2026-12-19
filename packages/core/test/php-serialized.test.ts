@@ -1,4 +1,5 @@
 import { describe, expect, test } from 'bun:test'
+
 import { parseImscpStructure, parsePhpSerialized } from '../src/moodle/php-serialized.ts'
 
 describe('parsePhpSerialized', () => {

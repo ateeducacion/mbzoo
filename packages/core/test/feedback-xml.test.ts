@@ -1,4 +1,5 @@
 import { describe, expect, test } from 'bun:test'
+
 import { parseFeedbackXml } from '../src/moodle/feedback-xml.ts'
 
 // Shape of SMR_SOR_01_09 "Encuesta sobre la asignatura" (REPO-004): labels

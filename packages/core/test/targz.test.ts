@@ -1,4 +1,5 @@
 import { describe, expect, test } from 'bun:test'
+
 import { tooLargeToRead } from '../src/archive/reader.ts'
 import { detectFormat, MbzParseError, sanitizeTarName, TarGzReader } from '../src/index.ts'
 

@@ -18,6 +18,7 @@
  * context, so the child is cross-origin with its own parent.
  */
 import { unzipSync } from 'fflate'
+
 import { guessMime } from './preview-utils.ts'
 
 export type EpubEntries = Map<string, Uint8Array>

@@ -67,10 +67,7 @@ export type DoctorRepairResponse =
   | { kind: 'doctor-repair'; id: number; ok: false; error: string }
 
 export type WorkerResponse =
-  | ParseResponse
-  | ReadResponse
-  | DoctorAnalyzeResponse
-  | DoctorRepairResponse
+  ParseResponse | ReadResponse | DoctorAnalyzeResponse | DoctorRepairResponse
 
 let session: Awaited<ReturnType<typeof openBackupSession>> | undefined
 let currentFile: File | undefined

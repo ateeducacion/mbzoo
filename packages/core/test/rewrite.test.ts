@@ -1,5 +1,7 @@
 import { describe, expect, test } from 'bun:test'
+
 import { gzipSync, strToU8, zipSync } from 'fflate'
+
 import { LazyZipReader, rewriteArchive, TarGzReader } from '../src/index.ts'
 
 function zip(entries: Record<string, string>): Blob {

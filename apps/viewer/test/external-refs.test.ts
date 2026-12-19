@@ -1,4 +1,5 @@
 import { describe, expect, test } from 'bun:test'
+
 import { classifyProvider, nameRemoteEmbeds, scanExternalRefs } from '../src/lib/external-refs.ts'
 
 const L = { external: 'Embedded from another site', open: 'Open in a new tab ↗' }

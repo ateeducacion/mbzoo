@@ -4,6 +4,7 @@
  * Usage: bun run apps/cli/src/main.ts <backup.mbz> [more.mbz …]
  */
 import { basename } from 'node:path'
+
 import { openBackup } from '@mbzoo/core'
 
 async function inspect(path: string): Promise<void> {

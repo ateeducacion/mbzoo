@@ -1,5 +1,6 @@
 import { describe, expect, test } from 'bun:test'
 import { join } from 'node:path'
+
 import { openBackup } from '../src/index.ts'
 import { MbzParseError } from '../src/model/backup.ts'
 

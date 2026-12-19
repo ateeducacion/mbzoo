@@ -1,4 +1,5 @@
 import { describe, expect, test } from 'bun:test'
+
 import { parseUsersXml } from '../src/moodle/users-xml.ts'
 
 // Shape verified against a Moodle 5.2.2 backup taken with users=1.

@@ -22,6 +22,7 @@
  * field id 0x0001.
  */
 import { inflateSync } from 'fflate'
+
 import type { BackupFormat } from '../model/backup.ts'
 import { MbzParseError } from '../model/backup.ts'
 import {

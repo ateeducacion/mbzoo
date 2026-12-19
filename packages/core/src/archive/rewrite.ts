@@ -13,6 +13,7 @@
  * checked before any archive bytes are produced.
  */
 import { gzipSync, Zip, ZipPassThrough } from 'fflate'
+
 import { MbzParseError } from '../model/backup.ts'
 import { LazyZipReader } from './lazy-zip-reader.ts'
 import type { ArchiveEntryInfo, ArchiveReader } from './reader.ts'

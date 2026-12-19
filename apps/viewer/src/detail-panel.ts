@@ -13,6 +13,7 @@
  */
 
 import { type ActivityInfo, type ActivitySettings, legacyModule } from '@mbzoo/core'
+
 import { buildActivityZip, exportFileName } from './lib/export.ts'
 import { detectLang, type StringKey, t } from './lib/i18n.ts'
 import { formatDate } from './lib/preview-utils.ts'

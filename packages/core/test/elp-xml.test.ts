@@ -1,4 +1,5 @@
 import { describe, expect, test } from 'bun:test'
+
 import { flattenElp, parseElpXml } from '../src/index.ts'
 
 // The eXe object-graph shape, verified against real REPO-004 .elp files:

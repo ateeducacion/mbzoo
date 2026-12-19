@@ -1,5 +1,7 @@
 import { describe, expect, test } from 'bun:test'
+
 import { strToU8, zipSync } from 'fflate'
+
 import { unzipPackage } from '../src/lib/epub-reader.ts'
 import {
   classifyExe,

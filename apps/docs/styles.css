@@ -197,8 +197,8 @@ html.rp-dark {
 }
 
 a.rp-link:not(.rp-button):not(.rp-nav-menu__item__container):not(.rp-nav__title__link):not(
-  .rp-sidebar-item
-) {
+    .rp-sidebar-item
+  ) {
   color: var(--md-orange-dark);
 }
 
