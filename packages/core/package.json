@@ -10,7 +10,7 @@
     "typecheck": "bun check"
   },
   "dependencies": {
-    "@zip.js/zip.js": "2.25.1",
+    "@zip.js/zip.js": "2.27.0",
     "fflate": "0.8.4",
     "saxes": "6.0.0"
   }
